@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: black;
+  background-color: white;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  background-color: rgb(0, 144, 118);
+  color: white;
+  padding: 50px 0 36px;
+}
+
+.kicker {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0 0 10px;
+}
+
+h1 {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 2.6rem;
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+
+.deck {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin: 0 0 18px;
+}
+
+.byline {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+h2 {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgb(0, 144, 118);
+  border-top: 3px solid rgb(0, 144, 118);
+  padding-top: 14px;
+  margin: 48px 0 18px;
+}
+
+h3 {
+  font-family: "Roboto", Arial, sans-serif;
+  margin: 0 0 14px;
+}
+
+figure {
+  margin: 32px 0;
+}
+
+figcaption {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: dimgray;
+  margin-top: 8px;
+}
+
+.credit {
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  margin-left: 4px;
+}
+
+.chart {
+  margin: 36px 0;
+  padding: 60px 20px;
+  background-color: whitesmoke;
+  border: 2px dashed gainsboro;
+  text-align: center;
+  font-family: "Roboto", Arial, sans-serif;
+  color: dimgray;
+}
+
+.card-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.card-images img {
+  border: 1px solid gainsboro;
+}
+
+.fact-box {
+  background-color: whitesmoke;
+  border-left: 6px solid rgb(0, 144, 118);
+  padding: 24px;
+  margin: 36px 0;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+th {
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: dimgray;
+}
+
+td, th {
+  padding: 9px 4px;
+  border-bottom: 1px solid gainsboro;
+}
+
+td + td {
+  font-weight: 700;
+  color: rgb(0, 144, 118);
+}
+
+.source {
+  font-size: 0.75rem;
+  color: dimgray;
+  margin: 12px 0 0;
+}
+
+.resources {
+  background-color: rgb(0, 144, 118);
+  color: white;
+  padding: 28px 24px;
+  margin: 48px 0;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.resource-grid p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.resource-grid .big {
+  font-size: 1.6rem;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+
+footer {
+  border-top: 1px solid gainsboro;
+  padding: 24px 0 40px;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 0.8rem;
+  color: dimgray;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .card-images,
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  blockquote {
+    font-size: 1.3rem;
+  }
+}
